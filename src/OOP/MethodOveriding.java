@@ -11,7 +11,6 @@ public class MethodOveriding {
         System.out.println("Method with One parameter:"+a);
     }
 
-
     public static void main(String[] args){
         MethodOveriding example=new MethodOveriding();
         example.Demo(5);
