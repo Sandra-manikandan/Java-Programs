@@ -1,4 +1,4 @@
-// Intuition
+package DSA_LeetCode.Easy;// Intuition
 // My first thought was to check every possible pair of elements in the array.
 // If the sum of two elements equals the target, I can return their indices.
 
